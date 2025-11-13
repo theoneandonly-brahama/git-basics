@@ -1,0 +1,2 @@
+"App version 2.0" 
+"another try at creating a conflict, first attempt wen through without conflict" 
